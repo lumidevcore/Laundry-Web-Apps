@@ -69,12 +69,12 @@ export default function Login() {
         <Logo />
 
         <div className="auth-hero">
-              <h2>Dari diterima sampai diambil, semua tercatat rapi.</h2>
-              <p>Satu tempat untuk pelanggan, transaksi, dan status cucian.</p>
-              <WashingMachine />
-              </div>
+          <h2>Dari diterima sampai diambil, semua tercatat rapi.</h2>
+          <p>Satu tempat untuk pelanggan, transaksi, dan status cucian.</p>
+          <WashingMachine />
+        </div>
 
-            <p className="auth-foot">© 2026 PT Jaya Merdeka Solution</p>
+        <p className="auth-foot">© 2026 PT Jaya Merdeka Solution</p>
       </aside>
       <main className="auth-main page theme-login">
         <div className="auth-bubbles" aria-hidden="true">
@@ -141,21 +141,19 @@ export default function Login() {
 
           <p className="auth-help">Lupa kata sandi? Hubungi pemilik usaha untuk mengatur ulang.</p>
 
-          {import.meta.env.DEV && (
-            <details className="demo" open>
-              <summary>Akun uji (hanya tampil saat pengembangan)</summary>
-              <div className="demo-list">
-                {DEMO.map((d) => (
-                  <button
-                    key={d.u} type="button" className="chip"
-                    onClick={() => setForm({ username: d.u, password: d.p })}
-                  >
-                    {d.label}
-                  </button>
-                ))}
-              </div>
-            </details>
-          )}
+          <details className="demo" open>
+            <summary>Coba akun demo (klik untuk mengisi)</summary>
+            <div className="demo-list">
+              {DEMO.map((d) => (
+                <button
+                  key={d.u} type="button" className="chip"
+                  onClick={() => setForm({ username: d.u, password: d.p })}
+                >
+                  {d.label}
+                </button>
+              ))}
+            </div>
+          </details>
         </div>
       </main>
     </div>
