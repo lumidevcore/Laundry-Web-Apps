@@ -14,7 +14,7 @@ const app = express();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://laundry-web-apps.vercel.app",
+  "https://laundry-jaya.vercel.app",
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
