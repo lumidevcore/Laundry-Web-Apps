@@ -142,7 +142,7 @@ export default function Login() {
           <p className="auth-help">Lupa kata sandi? Hubungi pemilik usaha untuk mengatur ulang.</p>
 
           {import.meta.env.DEV && (
-            <details className="demo">
+            <details className="demo" open>
               <summary>Akun uji (hanya tampil saat pengembangan)</summary>
               <div className="demo-list">
                 {DEMO.map((d) => (
